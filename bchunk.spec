@@ -1,10 +1,10 @@
 Summary: CD image format conversion from bin/cue to iso/cdr
 Name: bchunk
 Version: 1.2.2
-Release: 1
+Release: 2
 Group: Archiving/Other
 License: GPL
-Url: https://hes.iki.fi/bchunk
+Url: http://he.fi/bchunk/
 Source0: https://github.com/hessu/bchunk/archive/release/%{version}.tar.gz
 
 BuildRequires:	make
